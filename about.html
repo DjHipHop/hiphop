@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>درباره ما | DjHipHop</title>
+<link href="https://fonts.googleapis.com/css2?family=Lalezar&family=Vazirmatn:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><a class="logo" href="index.html" dir="ltr">DjHipHop</a>
+<nav><a href="index.html">فروشگاه</a><a href="about.html">درباره ما</a><a href="admin.html">ثبت قیمت</a></nav></header>
+<main>
+<h1>درباره DjHipHop</h1>
+<p>DjHipHop خدمات دی‌جی برای عروسی و مهمانی و همچنین آموزش دی‌جی ارائه می‌دهد.</p>
+<div class="box"><p>نشانی: مرند، خیابان شیخ‌رعیان</p>
+<p>تلفن: <a href="tel:09036544713" dir="ltr">09036544713</a></p>
+<p>اینستاگرام: <a href="https://instagram.com/djhiphop.music" dir="ltr">@djhiphop.music</a></p>
+<a class="btn" href="https://wa.me/989036544713">گفتگو با سازنده سایت در واتس‌اپ</a></div>
+<h2>گفتگو با هوش مصنوعی Claude</h2>
+<div class="box"><label>سؤال خود را بنویسید<textarea id="q" rows="4"></textarea></label>
+<button id="ask">کپی سؤال و باز کردن Claude</button>
+<p id="st" role="status">در صفحه Claude وارد حساب رایگان خود شوید و سؤال را Paste کنید.</p></div>
+</main>
+<script>
+document.getElementById('ask').onclick=()=>{
+ const t=document.getElementById('q').value.trim();
+ if(t&&navigator.clipboard) navigator.clipboard.writeText(t).catch(()=>{document.getElementById('st').textContent='کپی انجام نشد؛ متن را دستی کپی کنید.'});
+ window.open('https://claude.ai/new','_blank','noopener');
+};
+</script>
+</body></html>
